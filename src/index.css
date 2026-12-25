@@ -1,0 +1,129 @@
+@import "tailwindcss";
+
+@theme {
+  --color-cream: #FFF8F0;
+  --color-apricot: #FCEEE0;
+  --color-apricot-deep: #F6DFC7;
+  --color-espresso: #2B1F1B;
+  --color-cocoa: #5A463E;
+  --color-cocoa-light: #7D675E;
+  --color-terracotta: #E05A37;
+  --color-terracotta-dark: #C84726;
+  --color-teal: #1F6E78;
+  --color-teal-mist: #E3F3F3;
+  --color-butter: #F7B94B;
+  --color-butter-soft: #FFF1CC;
+  --color-sage: #2F855A;
+  --color-sage-soft: #E6F4EC;
+  --font-display: "Fraunces", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    font-family: var(--font-sans);
+    background-color: var(--color-cream);
+    color: var(--color-espresso);
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    font-variation-settings: "SOFT" 100;
+  }
+}
+
+.shadow-warm {
+  box-shadow: 0 10px 30px -10px rgba(43, 31, 27, 0.12), 0 2px 8px -2px rgba(43, 31, 27, 0.05);
+}
+
+.shadow-warm-lg {
+  box-shadow: 0 20px 50px -18px rgba(43, 31, 27, 0.18), 0 4px 12px -4px rgba(43, 31, 27, 0.06);
+}
+
+.shadow-sticker {
+  box-shadow: 0 8px 20px -6px rgba(43, 31, 27, 0.16), 0 0 0 2px #FFF8F0;
+}
+
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-7px) rotate(1.5deg);
+  }
+}
+
+@keyframes floatBubble {
+  0%, 100% {
+    transform: translateY(0px) scale(1);
+    opacity: 0.72;
+  }
+  50% {
+    transform: translateY(-10px) scale(1.06);
+    opacity: 0.95;
+  }
+}
+
+@keyframes marqueeSlide {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.animate-float-bubble {
+  animation: floatBubble 4.8s ease-in-out infinite;
+}
+
+.animate-marquee {
+  animation: marqueeSlide 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .animate-float-slow,
+  .animate-float-bubble,
+  .animate-marquee,
+  .animate-fade-up {
+    animation: none;
+  }
+}
+
+/* Custom subtle dot texture for bathhouse card warmth */
+.bg-dots-warm {
+  background-image: radial-gradient(rgba(224, 90, 55, 0.12) 1.2px, transparent 1.2px);
+  background-size: 20px 20px;
+}
+
+.bg-dots-teal {
+  background-image: radial-gradient(rgba(31, 110, 120, 0.13) 1.2px, transparent 1.2px);
+  background-size: 18px 18px;
+}
