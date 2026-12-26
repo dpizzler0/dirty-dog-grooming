@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dpizzler0.github.io/dirty-dog-grooming/sitemap.xml
