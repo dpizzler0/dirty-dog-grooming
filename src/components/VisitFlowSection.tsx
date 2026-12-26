@@ -36,6 +36,10 @@ export function VisitFlowSection() {
               <img
                 src="./assets/calm-care.jpg"
                 alt="Freshly groomed Shih Tzu wearing a terracotta bandana beside a smiling Chihuahua in a teal towel"
+                width={880}
+                height={660}
+                loading="lazy"
+                decoding="async"
                 className="w-full h-auto object-cover block"
               />
             </div>
