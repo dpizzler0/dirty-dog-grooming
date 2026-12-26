@@ -21,6 +21,9 @@ export function Footer() {
               Women-owned neighborhood pet groomer offering full grooming, bath &amp; brush, puppy
               first-grooms, de-shedding, and walk-in nail trimming &amp; grinding.
             </p>
+            <p className="text-xs text-[#C7B09E] mt-2">
+              Serving Rowland Heights, Puente Hills, Hacienda Heights, Walnut &amp; Diamond Bar.
+            </p>
             <div className="flex flex-wrap gap-2.5 mt-5">
               <a
                 href={BUSINESS.instagramUrl}
