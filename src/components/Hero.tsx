@@ -130,6 +130,10 @@ export function Hero({ onQuickBook }: { onQuickBook: () => void }) {
                 <img
                   src="./assets/hero-bath.jpg"
                   alt="Playful illustration of a happy fluffy puppy in a bubbly teal bath tub"
+                  width={880}
+                  height={880}
+                  fetchPriority="high"
+                  decoding="async"
                   className="w-full h-auto object-cover block"
                 />
               </div>
